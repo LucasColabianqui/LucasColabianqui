@@ -1,5 +1,5 @@
 <h1 align="center">Lucas Colabianqui Souza</h1>
-<p align="center"><b>Desenvolvedor Full Stack</b> · Itaperuna, RJ</p>
+<p align="center"><b>Desenvolvedor Full Stack</b> · Auxiliar de TI na NeoGuard · Itaperuna, RJ</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/lucas-colabianqui-89338a283/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -11,8 +11,9 @@
 
 Desenvolvo aplicações web de ponta a ponta: APIs em **Node.js** e interfaces em **React** com **TypeScript**. Gosto de código limpo, arquitetura bem dividida e testes que dão segurança para mudar.
 
+- Auxiliar de TI na **NeoGuard Segurança Eletrônica**, desenvolvendo ferramentas internas e automações
+- Cursando o 8º período de **Sistemas de Informação** no Instituto Federal Fluminense (IFF)
 - Construindo o **Nexus**, um organizador pessoal com assistente de IA (tarefas, agenda, estudos e finanças num lugar só)
-- Estudando arquitetura de software e qualidade de código
 - Aberto a oportunidades e projetos em desenvolvimento web
 
 ## Tecnologias
