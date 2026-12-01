@@ -1,0 +1,49 @@
+<h1 align="center">Lucas Colabianqui Souza</h1>
+<p align="center"><b>Desenvolvedor Full Stack</b> · Itaperuna, RJ</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/lucas-colabianqui-89338a283/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+</p>
+
+---
+
+## Sobre mim
+
+Desenvolvo aplicações web de ponta a ponta: APIs em **Node.js** e interfaces em **React** com **TypeScript**. Gosto de código limpo, arquitetura bem dividida e testes que dão segurança para mudar.
+
+- Construindo o **Nexus**, um organizador pessoal com assistente de IA (tarefas, agenda, estudos e finanças num lugar só)
+- Estudando arquitetura de software e qualidade de código
+- Aberto a oportunidades e projetos em desenvolvimento web
+
+## Tecnologias
+
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express">
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite">
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP">
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel">
+  <img src="https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white" alt="Jest">
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma">
+</p>
+
+## Projetos em destaque
+
+| Projeto | Descrição | Stack |
+|---|---|---|
+| [Locadora](https://github.com/LucasColabianqui/locadora) | Sistema de locadora de veículos com autenticação e gestão de clientes, frota e locações | React · TypeScript · Node.js |
+| [Gerenciador de Tarefas](https://github.com/LucasColabianqui/Gerenciador-de-tarefas) | App de tarefas full stack com documentação de arquitetura | Node.js · Express · Vercel |
+| [API de Usuários (MVC)](https://github.com/LucasColabianqui/api-users-mvc) | API de cadastro de usuários no padrão MVC | Node.js · Express |
+| [API em TypeScript](https://github.com/LucasColabianqui/Trabalho-da-faculdade) | API modular com banco SQLite e testes automatizados | TypeScript · Express · Jest |
+| [Qualidade de Código](https://github.com/LucasColabianqui/exercicio-qualidade-codigo) | 10 critérios de qualidade com exemplos de antes e depois | JavaScript |
+| [Hamburgueria](https://hamburgueria-wine.vercel.app) | Cardápio online com carrinho e pedido pelo WhatsApp | Tailwind CSS · JavaScript |
+
+## Contato
+
+Fale comigo pelo [LinkedIn](https://www.linkedin.com/in/lucas-colabianqui-89338a283/).
