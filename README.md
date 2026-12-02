@@ -21,6 +21,10 @@ Desenvolvo aplicações web de ponta a ponta: APIs em **Node.js** e interfaces e
 <p>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter">
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart">
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
   <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express">
@@ -38,12 +42,14 @@ Desenvolvo aplicações web de ponta a ponta: APIs em **Node.js** e interfaces e
 
 | Projeto | Descrição | Stack |
 |---|---|---|
+| [Finance App](https://github.com/LucasColabianqui/finance-app) | Simulador de investimentos na B3 com cotações em tempo real, compra e venda de ações e carteira | Laravel · PHP · Bootstrap |
 | [Locadora](https://github.com/LucasColabianqui/locadora) | Sistema de locadora de veículos com autenticação e gestão de clientes, frota e locações | React · TypeScript · Node.js |
+| [Simulador de Investimentos](https://github.com/LucasColabianqui/simulador-investimentos) | App de carteira de ações e FIIs com simulador de juros compostos | Flutter · Dart |
+| [Algoritmos de IA](https://github.com/LucasColabianqui/algoritmos-de-ia) | Busca Gulosa, A* e Colônia de Formigas com distâncias reais de estrada | JavaScript · Python |
+| [Sistemas Lineares](https://github.com/LucasColabianqui/sistemas-lineares) | Gauss-Jacobi, Gauss-Seidel e Cramer com interface gráfica | Java · Swing |
 | [Gerenciador de Tarefas](https://github.com/LucasColabianqui/Gerenciador-de-tarefas) | App de tarefas full stack com documentação de arquitetura | Node.js · Express · Vercel |
 | [API de Usuários (MVC)](https://github.com/LucasColabianqui/api-users-mvc) | API de cadastro de usuários no padrão MVC | Node.js · Express |
-| [API em TypeScript](https://github.com/LucasColabianqui/Trabalho-da-faculdade) | API modular com banco SQLite e testes automatizados | TypeScript · Express · Jest |
-| [Qualidade de Código](https://github.com/LucasColabianqui/exercicio-qualidade-codigo) | 10 critérios de qualidade com exemplos de antes e depois | JavaScript |
-| [Hamburgueria](https://hamburgueria-wine.vercel.app) | Cardápio online com carrinho e pedido pelo WhatsApp | Tailwind CSS · JavaScript |
+| [Exercícios de POO](https://github.com/LucasColabianqui/exercicios-poo-java) | Herança, classes abstratas e polimorfismo em 7 domínios | Java |
 
 ## Contato
 
