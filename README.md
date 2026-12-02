@@ -42,14 +42,17 @@ Desenvolvo aplicações web de ponta a ponta: APIs em **Node.js** e interfaces e
 
 | Projeto | Descrição | Stack |
 |---|---|---|
+| [Nexus](https://github.com/LucasColabianqui/nexus) | Organizador pessoal com assistente de IA: tarefas, agenda, estudos, finanças e gamificação, com 789 testes | React · TypeScript · Vite · IA |
 | [Finance App](https://github.com/LucasColabianqui/finance-app) | Simulador de investimentos na B3 com cotações em tempo real, compra e venda de ações e carteira | Laravel · PHP · Bootstrap |
 | [Locadora](https://github.com/LucasColabianqui/locadora) | Sistema de locadora de veículos com autenticação e gestão de clientes, frota e locações | React · TypeScript · Node.js |
 | [Simulador de Investimentos](https://github.com/LucasColabianqui/simulador-investimentos) | App de carteira de ações e FIIs com simulador de juros compostos | Flutter · Dart |
 | [Algoritmos de IA](https://github.com/LucasColabianqui/algoritmos-de-ia) | Busca Gulosa, A* e Colônia de Formigas com distâncias reais de estrada | JavaScript · Python |
 | [Sistemas Lineares](https://github.com/LucasColabianqui/sistemas-lineares) | Gauss-Jacobi, Gauss-Seidel e Cramer com interface gráfica | Java · Swing |
-| [Gerenciador de Tarefas](https://github.com/LucasColabianqui/Gerenciador-de-tarefas) | App de tarefas full stack com documentação de arquitetura | Node.js · Express · Vercel |
+| [Gerenciador de Tarefas](https://github.com/LucasColabianqui/Gerenciador-de-tarefas) | App de tarefas full stack com API documentada no Swagger | React · Node.js · Express |
 | [API de Usuários (MVC)](https://github.com/LucasColabianqui/api-users-mvc) | API de cadastro de usuários no padrão MVC | Node.js · Express |
 | [Exercícios de POO](https://github.com/LucasColabianqui/exercicios-poo-java) | Herança, classes abstratas e polimorfismo em 7 domínios | Java |
+| [Hamburgueria](https://hamburgueria-wine.vercel.app) | Cardápio online com carrinho, horário de funcionamento e pedido pelo WhatsApp | Tailwind CSS · JavaScript |
+| [SoftCoffee](https://landing-page-sobre-bebidas.vercel.app) | Landing page de receitas de café com galeria em mosaico | HTML · CSS |
 
 ## Contato
 
